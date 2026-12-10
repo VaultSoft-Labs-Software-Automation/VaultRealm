@@ -219,7 +219,7 @@ export const api = {
     data: Partial<{
       name: string;
       baseUrl: string;
-      apiKey: string;
+      apiKey?: string;
       defaultModel: string;
       timeoutS: number;
     }>,
